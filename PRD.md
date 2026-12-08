@@ -10,7 +10,7 @@
 ## 一、網站目標 (Project Goal)
 
 ### 1.1 品牌定位與核心業務
-- **品牌身份**：以「**emm-portfolio**」為對外形象之**獨立商業造型師個人工作室**，由主理人（商業造型師）與常態搭檔協力運作，並可依案件規模彈性擴編劇組助理團隊。
+- **品牌身份**：以「**emm-portfolio**」為對外形象之**獨立商業造型師個人工作室**，由造型師本人與常態搭檔協力運作，並可依案件規模彈性擴編劇組助理團隊。
 - **核心服務範疇**：專注於**商業／媒體製作**領域之**整體造型搭配發想與妝髮設計**，主力強項為 **MV 拍攝與劇組戲劇**，同時承接**平面攝影、雜誌、品牌型錄與藝人／KOL 活動造型**。
 
 ### 1.2 首要轉換目標 (Primary CTA & Conversion)
@@ -34,7 +34,7 @@
 ### 2.2 核心痛點與進站前 30 秒必看 3 大資訊
 - **最大決策顧慮（痛點）**：MV 與劇組拍攝工作量大、換裝緊湊，發案窗口擔心**單人接案造型師無法負荷大型現場工作量**。
 - **進站前 30 秒必確認之 3 項資訊**：
-  1. **團隊承載力與彈性編制**：明確展示主理人＋常態搭檔，並可依案件規模支援「一人組頭＋數位助理」或「雙人組頭＋數位助理」。
+  1. **團隊承載力與彈性編制**：明確展示造型師＋常態搭檔，並可依案件規模支援「一人組頭＋數位助理」或「雙人組頭＋數位助理」。
   2. **分類式過往代表作**：作品依「**MV / 劇組 / 平面**」清楚分類，方便窗口立即對照本次拍攝需求。
   3. **透明的服務範圍與合作流程**：清楚交代從前期企劃發想、借衣定裝到現場妝髮控場的完整流程與報價評估依據。
 
@@ -57,17 +57,19 @@
 ```css
 :root {
   /* 3 核心 HEX 色票 */
-  --color-bg: #16181D;           /* 主背景色：冷夜藍灰 */
-  --color-text: #E5E7EB;         /* 輔助／文字色：冷霧銀灰 */
-  --color-accent: #D94F30;       /* 強調色／CTA：片場錄影紅 (REC Red) */
+  --color-bg: #231815;           /* 主背景色：深焙可可暗底 */
+  --color-text: #A5BCD6;         /* 輔助／文字色：霧藍冷鋼灰 */
+  --color-accent: #460007;       /* 強調色／CTA 按鍵：深酒紅 (Oxblood) */
 
   /* 基於核心 3 色之介面階層衍生變數 */
-  --color-surface: #1F2229;      /* 卡片與區塊底色 */
-  --color-surface-elevated: #262A33; /* Modal / Hover 浮起層 */
-  --color-border: #323742;       /* 結構框線與分隔線 */
-  --color-text-muted: #9CA3AF;   /* 次要說明文字 */
-  --color-accent-hover: #E66042; /* CTA Hover 狀態 */
-  --color-on-accent: #FFFFFF;    /* 強調色按鈕文字 */
+  --color-surface: #2C1F1B;      /* 卡片與區塊底色 */
+  --color-surface-elevated: #362722; /* Modal / Hover 浮起層 */
+  --color-border: #4A3731;       /* 結構框線與分隔線 */
+  --color-text-muted: rgba(165, 188, 214, 0.72); /* 次要說明文字 */
+  --color-accent-hover: #610710; /* CTA Hover 狀態 */
+  --color-accent-border: #8C2632;/* 深酒紅按鍵與框線邊界 */
+  --color-accent-text: #D17882;  /* 暗底高可讀酒紅點綴字色 */
+  --color-on-accent: #A5BCD6;    /* 強調色按鈕文字 */
 
   /* 字體設定 */
   --font-display: "Syne", "Space Grotesk", "Noto Sans TC", sans-serif;
@@ -104,7 +106,7 @@ emm-portfolio/
 2. **頁尾 (`<footer>`)**：
    - 品牌簡述與版權宣告（`© 2026 emm-portfolio. All rights reserved.`）。
    - 4 頁快速導覽連結（顯式相對路徑）。
-   - 外部聯絡與社群連結：**Instagram**（佔位標記 `[待補正式 IG 連結]`）與 **Gmail**（佔位標記 `[待補正式 Gmail]`）。
+   - 外部聯絡與社群連結：**Instagram**（`https://www.instagram.com/emilyyyyyyy1220?gwpx=MXBucmN6MHZ3N281eg%3D%3D&utm_source=qr`）與 **Gmail**（佔位標記 `[待補正式 Gmail]`）。
 
 ---
 
@@ -145,7 +147,7 @@ emm-portfolio/
    - 標題：`TEAM & CREW STRUCTURE / 專業團隊與劇組編制`。
    - 副標：專為高強度影視片場打造的造型班底，靈活承接中小型拍攝至大型劇組專案。
 2. **區塊二：核心雙人成員介紹 (`<section class="team-members">`)**
-   - **成員 01｜主理人／獨立商業造型師（組頭）**：肖像佔位圖、職稱、核心職責（前期視覺與角色造型企劃、整體服裝搭配採購統籌、主妝髮設計、片場視覺把關）。
+   - **成員 01｜造型師（組頭）**：肖像圖、職稱、核心職責（前期視覺與角色造型企劃、整體服裝搭配採購統籌、主妝髮設計、片場視覺把關）。
    - **成員 02｜常態合作搭檔（協力組頭／資深造型協力）**：肖像佔位圖、職稱、核心職責（借衣與定裝點交控管、多角色同步搶妝換裝、大型劇組雙線組頭協作、片場服裝維護與備品管理）。
 3. **區塊三：彈性劇組編制模式 (`<section class="crew-scaling">`)**
    - 以兩張對比結構卡片，正面消除「怕單人無法負荷大量工作」痛點：
@@ -191,7 +193,7 @@ emm-portfolio/
    - **直接聯絡資訊卡 (`<aside class="contact-info">`)**：
      - **接案 Gmail**：先以佔位值 `emm.styling.placeholder@gmail.com`（標記 `[待上線前替換正式 Gmail]`）顯示，搭配 **「一鍵複製 Email」按鈕**與複製成功提示。
      - **預期回覆時效**：明確標示 **「收到信件後 2～3 個工作天內回覆」**。
-     - **社群作品連結**：**Instagram** 按鈕（先留佔位標記 `[待補正式 IG 連結]`，開新分頁含 `rel="noopener noreferrer"`）。
+     - **社群作品連結**：**Instagram** 按鈕（連結至 `https://www.instagram.com/emilyyyyyyy1220?gwpx=MXBucmN6MHZ3N281eg%3D%3D&utm_source=qr`，開新分頁含 `rel="noopener noreferrer"`）。
      - **急件提醒**：提醒附上劇本大綱／Moodboard 連結可加速報價評估。
    - **7 欄位靜態詢價表單 (`<form id="inquiry-form" novalidate>`)**：
      | 序號 | 欄位名稱 | HTML 類型 | 必填 | 驗證／選項規格 |
@@ -234,10 +236,10 @@ emm-portfolio/
 ├── style.css
 ├── script.js
 ├── PRD.md
-└── images/
-    └── （作品劇照、團隊肖像與片場佔位圖）
+└── img/
+    └── （作品劇照、團隊肖像與片場視覺圖）
 ```
-- **相對路徑護欄**：所有頁面的導覽連結、CSS/JS 引入與圖片路徑**一律使用顯式相對路徑**（`./index.html`、`./team.html`、`./services.html`、`./contact.html`、`./style.css`、`./script.js`、`./images/...`）。
+- **相對路徑護欄**：所有頁面的導覽連結、CSS/JS 引入與圖片路徑**一律使用顯式相對路徑**（`./index.html`、`./team.html`、`./services.html`、`./contact.html`、`./style.css`、`./script.js`、`./img/...`）。
 - **嚴禁**使用 `/` 開頭的根路徑（如 `/style.css` 或 `/team.html`），避免在 GitHub Pages 子路徑或本機 `file://` 開啟時失效。
 
 ### 5.3 RWD 響應式斷點規格（Mobile-First）
@@ -261,7 +263,7 @@ emm-portfolio/
 ### 5.5 字體與圖片資產規範
 - **字體載入**：於 4 頁 `<head>` 引入免費 **Google Fonts**（`Syne`、`Space Grotesk`、`Noto Sans TC`，採 `display=swap`）並設定系統黑體備援；確保離線環境下版面亦不崩壞。
 - **圖片與佔位規格**：
-  - 初期開發先以統一深色片場風格之 SVG／佔位圖存放於 `./images/`，標註建議替換比例（作品卡片採 `4:5` 或 `16:10` 統一裁切 `object-fit: cover`）。
+  - 初期開發先生成統一前衛冷調片場風格之 11 張專屬視覺圖存放於 `./img/`（作品卡片統一採 `4:5` 直式裁切 `object-fit: cover`，文案維持中性佔位如 `MV 作品 01`，日後可隨時替換實拍與正式案名）。
   - 所有 `<img>` 必備語意 `alt` 屬性；首屏以外圖片強制加上 `loading="lazy"` 以優化手機 70% 載入速度。
 
 ---
@@ -271,13 +273,12 @@ emm-portfolio/
 ### 6.1 開發驗收檢查清單 (Acceptance Criteria)
 - [ ] 4 個頁面皆通過 HTML5 語意結構檢查，且零使用 Vue、React、Vite、Tailwind 或任何第三方套件。
 - [ ] 全站所有跨頁連結、CSS、JS、圖片皆使用 `./` 相對路徑，雙擊本機檔案與靜態伺服器皆無 404 錯誤。
-- [ ] 視覺配色嚴格符合 `#16181D`、`#E5E7EB`、`#D94F30` 三核心 HEX 色票，皆定義於 `style.css` `:root`。
+- [ ] 視覺配色嚴格符合 `#231815`、`#A5BCD6`、`#460007` 三核心 HEX 色票，皆定義於 `style.css` `:root`。
 - [ ] 手機寬度（`375px` / `390px`）下全面單欄無水平捲軸溢出，漢堡選單開合順暢、按鈕熱區 ≥ `44px`。
 - [ ] 首頁 7 件作品（MV 2、劇組 3、平面 2）篩選正確，點擊每件皆可開啟燈箱顯示完整選項 A 資訊並支援 `ESC` 關閉。
 - [ ] 聯絡頁 7 欄表單空值與錯誤 Email 可正確攔截，通過驗證後可成功組裝 `mailto:` 內容並支援一鍵複製 Email 與詢價內容。
 
 ### 6.2 上線前業主待補資料清單
 - [ ] 正式接案 **Gmail 地址**（替換 `contact.html`、`script.js` 與 4 頁 `<footer>` 佔位信箱）
-- [ ] 正式 **Instagram 連結**（替換 `contact.html` 與 4 頁 `<footer>` 佔位連結）
 - [ ] 7 件代表作正式劇照與文案（MV 2 件、劇組 3 件、平面 2 件）
-- [ ] 主理人與常態搭檔之正式形象照與真實姓名／稱謂
+- [ ] 造型師與常態搭檔之正式形象照與真實姓名／稱謂
